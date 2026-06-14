@@ -1,22 +1,20 @@
 ---
 name: council
 description: >-
-  Convene a panel of independent "generator" agents (each reasoning from a
-  distinct lens, one always from first principles), score their candidates
-  against an explicit rubric, then have a chairman synthesize the best elements
-  of each into one coherent final deliverable. Use this whenever an objective is
-  open-ended enough that one first-draft would be weaker than generating several
-  independent attempts and merging the best of each — marketing copy, naming,
-  taglines, positioning and messaging, pitch angles, strategy options, design or
-  architecture decisions, pricing approaches, email/landing-page copy, or any
-  "give me the best possible X" request. Trigger it even when the user doesn't
-  say "council," "panel," or "agents" — phrases like "brainstorm a few angles
-  and pick the best," "I want options then a recommendation," "make this as
-  strong as it can be," or "get me the best version of this" are all signals.
-  Do NOT use it for tasks with a single correct answer (a bug fix, a factual
-  lookup, a mechanical transform), nor for quick single-pass edits where spinning
-  up several parallel agents would cost more than the result is worth — reserve it
-  for objectives that genuinely benefit from multiple independent attempts.
+  Convene a panel of independent generator agents (each reasoning from a
+  distinct lens, one from first principles), score their candidates against an
+  explicit rubric, then have a chairman synthesize the best of each into one
+  coherent final deliverable. Use whenever an objective is open-ended enough
+  that one first draft would be weaker than generating several independent
+  attempts and merging the best — marketing copy, naming, taglines, positioning,
+  pitch angles, strategy options, design/architecture decisions, pricing.
+  Trigger even when the user doesn't say council, panel, or agents — cues
+  include "brainstorm a few angles and pick the best," "I want options then a
+  recommendation," or "get me the best version of this." Do NOT use for tasks
+  with a single correct answer (a bug fix, a lookup, a mechanical transform),
+  nor for quick single-pass edits where parallel agents cost more than the
+  result is worth — reserve it for objectives that genuinely benefit from
+  multiple independent attempts.
 ---
 
 # Council
